@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11.314 11.314">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #062f4f;
+      }
+    </style>
+  </defs>
+  <path id="Combined_Shape" data-name="Combined Shape" class="cls-1" d="M7,8H1A1,1,0,0,1,1,6H6V1A1,1,0,0,1,8,1V7A1,1,0,0,1,7,8Z" transform="translate(5.657 0) rotate(45)"/>
+</svg>
